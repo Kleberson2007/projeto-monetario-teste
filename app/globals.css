@@ -1,0 +1,31 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0%;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#titulo {
+  border: 2px solid black;
+  width: 100vw;
+  height: 10vh;
+}
+
+#dados {
+  border: 2px solid blue;
+  width: 100vw;
+  height: 10vh;
+}
+
+#planilha {
+  border: 2px solid red;
+  width: 100vw;
+  height: 80vh;
+}
